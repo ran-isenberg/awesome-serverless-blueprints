@@ -130,6 +130,15 @@ Each blueprint includes the infrastructure as code (IaC) tool, CI/CD pipeline, p
     <td>GitHub Actions</td>
     <td>Java, TypeScript, Python</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/SO-LEAN/prospecterapp">Prospecter</a></td>
+    <td><a href="https://github.com/michel-maier">Michel Maier</a></td>
+    <td><img src="https://img.shields.io/github/stars/SO-LEAN/prospecterapp?style=social" height="25"/></td>
+    <td>Open source CRM showing a full PHP application on AWS serverless: one DynamoDB table per bounded context, a transactional outbox to EventBridge, Cognito sign-in and an MCP server.</td>
+    <td>Terraform</td>
+    <td>GitHub Actions</td>
+    <td>PHP, TypeScript</td>
+  </tr>
 </table>
 
 ---
